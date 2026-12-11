@@ -1,0 +1,51 @@
+
+# Private reference data
+data/reference_videos/
+data/reference_audio/
+data/generated_audio/
+data/extracted_frames/
+analysis/transcripts/
+
+# Generated outputs
+output/
+generation/
+
+# Model weights
+models/
+*.pth
+*.pth.tar
+*.safetensors
+*.ckpt
+*.pt
+
+# Media files
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+
+# Python environments
+venv/
+.venv/
+env/
+indicf5-env/
+sadtalker-env/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Notebook temporary files
+.ipynb_checkpoints/
+# Local notebook backup and Colab exports
+notebooks/*_backup.ipynb
+notebooks/*- Colab.html
+notebooks/*- Colab_files/
